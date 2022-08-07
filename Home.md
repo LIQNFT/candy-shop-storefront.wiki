@@ -1,2 +1,2 @@
 Example link at 
-https://master.d2tm3xukfy2ici.amplifyapp.com/
+https://master.dnmy5kh1bttcy.amplifyapp.com/
