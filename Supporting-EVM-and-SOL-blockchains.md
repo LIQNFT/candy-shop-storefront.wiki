@@ -1,5 +1,5 @@
-To make the project works with both EVM and SOL blockchain, I have to rewrite the way we get user wallet when connecting to supported wallet: SOL (Phantom, SolFlare), EVM (Metamask). 
-For EVM we supported 4 networks in this file config: https://github.com/LIQNFT/candy-shop-storefront/blob/master/src/utils/evm-networks.ts
+To make the project works with both EVM and SOL blockchain, the way to get user wallet is rewritten to connect the following wallets: SOL (Phantom, SolFlare), EVM (Metamask). 
+For EVM 4 networks is currently supported, listed in this file config: https://github.com/LIQNFT/candy-shop-storefront/blob/master/src/utils/evm-networks.ts
 
 Some new refactors: 
 1. New UI ConnectButton: handle connection on multiple chains, it is using `useConnection` to generate custom user wallet interface
